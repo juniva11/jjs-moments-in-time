@@ -1,4 +1,10 @@
-.private/
+
+```text
 node_modules/
-*.sqlite*
-owner-key.txt
+.env
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+.DS_Store
+Thumbs.db
