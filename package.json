@@ -1,0 +1,8 @@
+{
+  "name": "family-history-next-step-organiser",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node server.mjs", "test": "node --test tests/*.test.mjs", "build": "node --check server.mjs && node --check core.mjs && node --check payments.mjs && node --check public/payment-ui.js && node --check public/journey-ui.js && node --check public/journey-model.js && node --check public/app.js && node --check public/voice.js" }
+}
